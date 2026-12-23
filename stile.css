@@ -85,7 +85,7 @@ details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:7
 .ic{--c:light-dark(#0b7a75,#5fd0c8);flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:13px;color:var(--c);background:color-mix(in srgb,var(--c) 15%,var(--card))}
 .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .pre{--c:light-dark(#137a4b,#5fd39a)}.fer{--c:light-dark(#a85a00,#ffb95e)}.tur{--c:light-dark(#1f5f9b,#7db8f0)}.pag{--c:light-dark(#b80f6b,#ff7cc0)}.doc{--c:light-dark(#0b7a75,#5fd0c8)}
-.nav b{display:flex;align-items:center;gap:10px;font-size:19px}.marchio{width:15px;height:25px}
+.nav b{display:flex;align-items:center;gap:10px;font-size:19px}.marchio{width:32px;height:32px}
 .chips li{display:flex;align-items:center;gap:7px;padding:5px 14px 5px 6px}.chips .ic{width:28px;height:28px;border-radius:50%}.chips .ic svg{width:16px;height:16px}
 .lista li{display:flex;gap:14px;align-items:flex-start}
 .riga .d{display:flex;gap:12px;align-items:center}.riga .ic{width:36px;height:36px;border-radius:11px}.riga .ic svg{width:20px;height:20px}
