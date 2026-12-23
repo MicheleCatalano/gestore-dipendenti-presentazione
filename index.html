@@ -4,16 +4,17 @@
 <meta name="description" content="Gestionale del personale per piccole e medie imprese: timbrature dal telefono, ferie e permessi, turni, buste paga e rendiconto per il consulente.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="icon" href="img/icona.png">
 <link rel="stylesheet" href="stile.css">
 </head><body>
-<nav class="nav" aria-label="Pagine"><div class="in"><b>Gestore dipendenti</b><a href="index.html" aria-current=page>Presentazione</a><a href="schermate.html">Schermate</a><a href="guida.html">Guida</a></div></nav>
+<nav class="nav" aria-label="Pagine"><div class="in"><b><svg class="marchio" viewBox="0 0 24 40" aria-hidden="true"><path d="M2 20V12a10 10 0 0 1 20 0v8z" fill="#1f5f9b"/><path d="M2 20v8a10 10 0 0 0 20 0v-8z" fill="#17885a"/></svg>Gestore dipendenti</b><a href="index.html" aria-current=page>Presentazione</a><a href="schermate.html">Schermate</a><a href="guida.html">Guida</a></div></nav>
 <header class="band hero">
   <div class="in">
     <div>
       <h1>Il personale in ordine, dal telefono dei dipendenti</h1>
       <p class="lead">Presenze, ferie, turni e buste paga in un'unica app con il nome e i colori della vostra azienda. I dipendenti la usano dal telefono, l'ufficio dal computer, il consulente riceve il mese già pronto.</p>
       <a class="cta" href="guida.html">Leggi la guida</a>
-      <ul class="chips"><li>Timbratura con QR</li><li>Ferie e permessi</li><li>Cambi turno</li><li>Buste paga</li><li>Rendiconto per il consulente</li></ul>
+      <ul class="chips"><li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#qr-code"/></svg></span>Timbratura con QR</li><li><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#sun"/></svg></span>Ferie e permessi</li><li><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#arrow-left-right"/></svg></span>Cambi turno</li><li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#receipt-text"/></svg></span>Buste paga</li><li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#calculator"/></svg></span>Rendiconto per il consulente</li></ul>
     </div>
     <div>
       <div class="scena">
@@ -32,11 +33,11 @@
       <p class="lead">Ogni mese le stesse ore se ne vanno a ricopiare fogli firma, rincorrere richieste di ferie arrivate su WhatsApp e rifare i conteggi per il consulente. Il gestionale raccoglie tutto in un solo posto, mentre succede.</p>
     </div>
     <div class="prima-dopo">
-      <div class="riga"><span class="p">Foglio firma da ricopiare</span><span class="f">→</span><span class="d">Timbratura dal telefono, cartellino calcolato</span></div>
-      <div class="riga"><span class="p">Ferie chieste a voce o per messaggio</span><span class="f">→</span><span class="d">Richiesta nell'app, approvazione con un clic</span></div>
-      <div class="riga"><span class="p">Buste paga mandate una per una</span><span class="f">→</span><span class="d">Un solo PDF del consulente, diviso e assegnato da solo</span></div>
-      <div class="riga"><span class="p">Conteggi di fine mese a mano</span><span class="f">→</span><span class="d">Rendiconto e tracciato paghe pronti</span></div>
-      <div class="riga"><span class="p">"Chi c'è oggi?"</span><span class="f">→</span><span class="d">Presenze del giorno in tempo reale</span></div>
+      <div class="riga"><span class="p">Foglio firma da ricopiare</span><span class="f">→</span><span class="d"><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#qr-code"/></svg></span>Timbratura dal telefono, cartellino calcolato</span></div>
+      <div class="riga"><span class="p">Ferie chieste a voce o per messaggio</span><span class="f">→</span><span class="d"><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#sun"/></svg></span>Richiesta nell'app, approvazione con un clic</span></div>
+      <div class="riga"><span class="p">Buste paga mandate una per una</span><span class="f">→</span><span class="d"><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#receipt-text"/></svg></span>Un solo PDF del consulente, diviso e assegnato da solo</span></div>
+      <div class="riga"><span class="p">Conteggi di fine mese a mano</span><span class="f">→</span><span class="d"><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#calculator"/></svg></span>Rendiconto e tracciato paghe pronti</span></div>
+      <div class="riga"><span class="p">"Chi c'è oggi?"</span><span class="f">→</span><span class="d"><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#user-check"/></svg></span>Presenze del giorno in tempo reale</span></div>
     </div>
   </div>
 </section>
@@ -45,10 +46,10 @@
   <div class="in">
     <h2>Una giornata con il gestionale</h2>
     <div class="giorno">
-      <div class="passo"><div class="ora">08:02</div><h3>Marco timbra l'entrata</h3><p>Inquadra con il telefono il QR mostrato da un dispositivo in sede: il codice cambia ogni 30 secondi. In alternativa usa il suo PIN.</p><a class="apri" href="img/pos-qr.webp"><img src="img/pos-qr.webp" width="640" height="780" loading="lazy" alt="Postazione in sede con il codice QR che cambia ogni 30 secondi"></a></div>
-      <div class="passo"><div class="ora">10:30</div><h3>Giulia chiede due giorni di ferie</h3><p>Sceglie le date nell'app e vede subito quanti giorni le restano.</p><a class="apri" href="img/tel-richiesta.webp"><img src="img/tel-richiesta.webp" width="640" height="1313" loading="lazy" alt="Richiesta di ferie sul telefono con il calcolo dei giorni che restano"></a></div>
-      <div class="passo"><div class="ora">11:00</div><h3>L'ufficio approva</h3><p>Nella home trova la richiesta, vede se nel reparto manca già qualcuno e approva. Giulia riceve l'esito.</p></div>
-      <div class="passo"><div class="ora">fine mese</div><h3>Il consulente riceve il mese</h3><p>Il cartellino è già calcolato: ritardi, flessibilità, ore extra, ferie e permessi. Si chiude il mese e si invia il rendiconto.</p></div>
+      <div class="passo pre"><div class="testa"><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#qr-code"/></svg></span><div class="ora">08:02</div></div><h3>Marco timbra l'entrata</h3><p>Inquadra con il telefono il QR mostrato da un dispositivo in sede: il codice cambia ogni 30 secondi. In alternativa usa il suo PIN.</p><a class="apri" href="img/pos-qr.webp"><img src="img/pos-qr.webp" width="640" height="780" loading="lazy" alt="Postazione in sede con il codice QR che cambia ogni 30 secondi"></a></div>
+      <div class="passo fer"><div class="testa"><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#sun"/></svg></span><div class="ora">10:30</div></div><h3>Giulia chiede due giorni di ferie</h3><p>Sceglie le date nell'app e vede subito quanti giorni le restano.</p><a class="apri" href="img/tel-richiesta.webp"><img src="img/tel-richiesta.webp" width="640" height="1313" loading="lazy" alt="Richiesta di ferie sul telefono con il calcolo dei giorni che restano"></a></div>
+      <div class="passo doc"><div class="testa"><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#check-check"/></svg></span><div class="ora">11:00</div></div><h3>L'ufficio approva</h3><p>Nella home trova la richiesta, vede se nel reparto manca già qualcuno e approva. Giulia riceve l'esito.</p><a class="apri" href="img/pc-calendario.webp"><img class="largo" src="img/pc-calendario.webp" width="1600" height="1075" loading="lazy" alt="Calendario delle assenze con le richieste da approvare"></a></div>
+      <div class="passo pag"><div class="testa"><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#calculator"/></svg></span><div class="ora">fine mese</div></div><h3>Il consulente riceve il mese</h3><p>Il cartellino è già calcolato: ritardi, flessibilità, ore extra, ferie e permessi. Si chiude il mese e si invia il rendiconto.</p><a class="apri" href="img/pc-cartellino.webp"><img class="largo" src="img/pc-cartellino.webp" width="1600" height="1075" loading="lazy" alt="Cartellino del mese già calcolato"></a></div>
     </div>
     <p class="nota">Nomi e orari d'esempio.</p>
   </div>
@@ -61,27 +62,27 @@
       <div>
         <h3>Per l'azienda</h3>
         <ul class="lista">
-          <li><b>Chi è al lavoro adesso</b>Presenze del giorno a colpo d'occhio, con ritardi e chi non ha ancora timbrato.</li>
-          <li><b>Tutto ciò che resta da fare</b>Un solo riquadro: richieste, timbrature da sistemare, documenti non confermati, schede incomplete.</li>
-          <li><b>Approvazioni in un posto solo</b>Ferie, permessi, cambi turno, ore extra e correzioni delle timbrature.</li>
-          <li><b>Cartellino mensile calcolato</b>Ritardi, flessibilità, ore extra e banca ore secondo l'orario di ciascuno.</li>
-          <li><b>Ferie e ROL che maturano da soli</b>Secondo i parametri del CCNL, il part-time e l'anzianità.</li>
-          <li><b>Pronto per il consulente</b>Rendiconto del mese e tracciato per il software paghe.</li>
-          <li><b>Turni della settimana su una griglia</b>Turni tipo, copia della settimana precedente, avviso via email a chi cambia.</li>
-          <li><b>Partenza rapida</b>I dipendenti si importano da Excel, con controllo degli errori prima di salvare.</li>
-          <li><b>Reparti e responsabili</b>Ogni responsabile approva solo per la propria squadra.</li>
+          <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#user-check"/></svg></span><div><b>Chi è al lavoro adesso</b>Presenze del giorno a colpo d'occhio, con ritardi e chi non ha ancora timbrato.</div></li>
+          <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#list-checks"/></svg></span><div><b>Tutto ciò che resta da fare</b>Un solo riquadro: richieste, timbrature da sistemare, documenti non confermati, schede incomplete.</div></li>
+          <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#check-check"/></svg></span><div><b>Approvazioni in un posto solo</b>Ferie, permessi, cambi turno, ore extra e correzioni delle timbrature.</div></li>
+          <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#clock"/></svg></span><div><b>Cartellino mensile calcolato</b>Ritardi, flessibilità, ore extra e banca ore secondo l'orario di ciascuno.</div></li>
+          <li><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#sun"/></svg></span><div><b>Ferie e ROL che maturano da soli</b>Secondo i parametri del CCNL, il part-time e l'anzianità.</div></li>
+          <li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#calculator"/></svg></span><div><b>Pronto per il consulente</b>Rendiconto del mese e tracciato per il software paghe.</div></li>
+          <li><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#calendar-range"/></svg></span><div><b>Turni della settimana su una griglia</b>Turni tipo, copia della settimana precedente, avviso via email a chi cambia.</div></li>
+          <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#file-spreadsheet"/></svg></span><div><b>Partenza rapida</b>I dipendenti si importano da Excel, con controllo degli errori prima di salvare.</div></li>
+          <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#users"/></svg></span><div><b>Reparti e responsabili</b>Ogni responsabile approva solo per la propria squadra.</div></li>
         </ul>
       </div>
       <div>
         <h3>Per il dipendente</h3>
         <ul class="lista">
-          <li><b>Timbra in due secondi</b>QR in sede o PIN, dal proprio telefono; si installa come un'app.</li>
-          <li><b>Chiede ferie, permessi e cambi turno</b>E ne segue lo stato senza telefonare in ufficio.</li>
-          <li><b>Vede il proprio cartellino e i saldi</b>Ore lavorate, ferie, ROL ed ex festività residui.</li>
-          <li><b>Non perde le timbrature</b>Se dimentica l'uscita riceve un promemoria e chiede la correzione dall'app.</li>
-          <li><b>Apre le buste paga nell'app</b>Sempre disponibili, solo le proprie.</li>
-          <li><b>Legge i documenti aziendali</b>Conferma la lettura dal telefono, senza fogli da firmare e riportare.</li>
-          <li><b>Gestisce da solo la password</b>La sceglie e la recupera con un link via email.</li>
+          <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#qr-code"/></svg></span><div><b>Timbra in due secondi</b>QR in sede o PIN, dal proprio telefono; si installa come un'app.</div></li>
+          <li><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#sun"/></svg></span><div><b>Chiede ferie, permessi e cambi turno</b>E ne segue lo stato senza telefonare in ufficio.</div></li>
+          <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#clock"/></svg></span><div><b>Vede il proprio cartellino e i saldi</b>Ore lavorate, ferie, ROL ed ex festività residui.</div></li>
+          <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#bell"/></svg></span><div><b>Non perde le timbrature</b>Se dimentica l'uscita riceve un promemoria e chiede la correzione dall'app.</div></li>
+          <li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#receipt-text"/></svg></span><div><b>Apre le buste paga nell'app</b>Sempre disponibili, solo le proprie.</div></li>
+          <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#file-check"/></svg></span><div><b>Legge i documenti aziendali</b>Conferma la lettura dal telefono, senza fogli da firmare e riportare.</div></li>
+          <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#key-round"/></svg></span><div><b>Gestisce da solo la password</b>La sceglie e la recupera con un link via email.</div></li>
         </ul>
       </div>
     </div>
@@ -92,12 +93,12 @@
   <div class="in">
     <h2>Perché conviene</h2>
     <div class="vantaggi">
-      <div class="v"><h3>Meno lavoro d'ufficio</h3><p>Niente fogli da ricopiare né conteggi a mano a fine mese.</p></div>
-      <div class="v"><h3>Meno errori e contestazioni</h3><p>Una timbratura non si modifica: la correzione si aggiunge, con autore e motivo. Le manomissioni vengono segnalate.</p></div>
-      <div class="v"><h3>Pronto in pochi minuti</h3><p>Si installa come un sito web; una configurazione guidata accompagna passo per passo.</p></div>
-      <div class="v"><h3>I dati restano vostri</h3><p>Gira sul vostro spazio web, non su un servizio di terzi. Backup automatici ogni giorno.</p></div>
-      <div class="v"><h3>Con il vostro marchio</h3><p>Nome, logo e colori dell'azienda nell'app, sul telefono e nelle email.</p></div>
-      <div class="v"><h3>Sempre aggiornato</h3><p>Le nuove versioni si installano dalla pagina Sistema, verificate con firma digitale.</p></div>
+      <div class="v"><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#hourglass"/></svg></span><h3>Meno lavoro d'ufficio</h3><p>Niente fogli da ricopiare né conteggi a mano a fine mese.</p></div>
+      <div class="v"><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#shield-check"/></svg></span><h3>Meno errori e contestazioni</h3><p>Una timbratura non si modifica: la correzione si aggiunge, con autore e motivo. Le manomissioni vengono segnalate.</p></div>
+      <div class="v"><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#rocket"/></svg></span><h3>Pronto in pochi minuti</h3><p>Si installa come un sito web; una configurazione guidata accompagna passo per passo.</p></div>
+      <div class="v"><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#server"/></svg></span><h3>I dati restano vostri</h3><p>Gira sul vostro spazio web, non su un servizio di terzi. Backup automatici ogni giorno.</p></div>
+      <div class="v"><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#palette"/></svg></span><h3>Con il vostro marchio</h3><p>Nome, logo e colori dell'azienda nell'app, sul telefono e nelle email.</p></div>
+      <div class="v"><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#refresh-cw"/></svg></span><h3>Sempre aggiornato</h3><p>Le nuove versioni si installano dalla pagina Sistema, verificate con firma digitale.</p></div>
     </div>
   </div>
 </section>
@@ -109,11 +110,11 @@
       <p class="lead">Un gestionale del personale custodisce dati delicati. Le scelte sono state fatte per ridurre i rischi, non per aggiungerli.</p>
     </div>
     <ul class="lista">
-      <li><b>Niente GPS, niente impronte digitali</b>Si timbra con il QR in sede, con il PIN o con un bottone nell'app: nessun dato biometrico, nessuna posizione del telefono.</li>
-      <li><b>Dati sulla salute riservati</b>Malattia, infortunio e permessi 104 li vede solo l'amministrazione; i responsabili vedono solo "assente".</li>
-      <li><b>Accessi protetti</b>Blocco dopo troppi tentativi, verifica in due passaggi per gli amministratori e avvisi di accesso sospetto nella campanella.</li>
-      <li><b>Documenti privacy pronti da completare</b>Bozza di informativa e regolamento, modificabili con il consulente. L'invio nell'app registra apertura e conferma, con solleciti automatici.</li>
-      <li><b>Conservazione dei dati</b>Periodi di conservazione impostabili e cancellazione automatica di ciò che è scaduto.</li>
+      <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#map-pin-off"/></svg></span><div><b>Niente GPS, niente impronte digitali</b>Si timbra con il QR in sede, con il PIN o con un bottone nell'app: nessun dato biometrico, nessuna posizione del telefono.</div></li>
+      <li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#heart-pulse"/></svg></span><div><b>Dati sulla salute riservati</b>Malattia, infortunio e permessi 104 li vede solo l'amministrazione; i responsabili vedono solo "assente".</div></li>
+      <li><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#lock"/></svg></span><div><b>Accessi protetti</b>Blocco dopo troppi tentativi, verifica in due passaggi per gli amministratori e avvisi di accesso sospetto nella campanella.</div></li>
+      <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#file-check"/></svg></span><div><b>Documenti privacy pronti da completare</b>Bozza di informativa e regolamento, modificabili con il consulente. L'invio nell'app registra apertura e conferma, con solleciti automatici.</div></li>
+      <li><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#archive"/></svg></span><div><b>Conservazione dei dati</b>Periodi di conservazione impostabili e cancellazione automatica di ciò che è scaduto.</div></li>
     </ul>
   </div>
 </section>
@@ -123,10 +124,10 @@
     <h2>Si attiva solo ciò che serve</h2>
     <p class="lead">Il nucleo comprende dipendenti, reparti, documenti e approvazioni. Sopra si accendono i moduli, uno per uno, anche in un secondo momento.</p>
     <div class="moduli">
-      <div class="m"><div class="tag">Modulo</div><h3>Timbrature e cartellino</h3><p>QR, PIN, promemoria, correzioni, chiusura del mese.</p></div>
-      <div class="m"><div class="tag">Modulo</div><h3>Ferie e permessi</h3><p>Maturazione, richieste, causali, calendario assenze.</p></div>
-      <div class="m"><div class="tag">Modulo</div><h3>Orari e cambi turno</h3><p>Orari settimanali, quadro turni e richieste di cambio.</p></div>
-      <div class="m"><div class="tag">Modulo</div><h3>Buste paga</h3><p>PDF del consulente diviso in automatico, lettura nell'app, registro degli accessi.</p></div>
+      <div class="m pre"><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#qr-code"/></svg></span><h3>Timbrature e cartellino</h3><p>QR, PIN, promemoria, correzioni, chiusura del mese.</p></div>
+      <div class="m fer"><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#sun"/></svg></span><h3>Ferie e permessi</h3><p>Maturazione, richieste, causali, calendario assenze.</p></div>
+      <div class="m tur"><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#arrow-left-right"/></svg></span><h3>Orari e cambi turno</h3><p>Orari settimanali, quadro turni e richieste di cambio.</p></div>
+      <div class="m pag"><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#receipt-text"/></svg></span><h3>Buste paga</h3><p>PDF del consulente diviso in automatico, lettura nell'app, registro degli accessi.</p></div>
     </div>
   </div>
 </section>
@@ -135,10 +136,10 @@
   <div class="in">
     <h2>Come si parte</h2>
     <ol class="partenza">
-      <li><h3>Installazione</h3><p>Sul vostro spazio web, come un sito: serve PHP 8.1 o superiore e un database MySQL.</p></li>
-      <li><h3>Configurazione guidata</h3><p>Azienda, aspetto dell'app, regole di timbratura e ferie, dipendenti anche da Excel.</p></li>
-      <li><h3>Invito ai dipendenti</h3><p>Ognuno riceve un'email per scegliere la password e installa l'app sul telefono.</p></li>
-      <li><h3>Avvio</h3><p>Si eliminano i dati di prova, si inseriscono i saldi di partenza e si comincia.</p></li>
+      <li><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#hard-drive"/></svg></span><h3>Installazione</h3><p>Sul vostro spazio web, come un sito: serve PHP 8.1 o superiore e un database MySQL.</p></li>
+      <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#settings"/></svg></span><h3>Configurazione guidata</h3><p>Azienda, aspetto dell'app, regole di timbratura e ferie, dipendenti anche da Excel.</p></li>
+      <li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#mail"/></svg></span><h3>Invito ai dipendenti</h3><p>Ognuno riceve un'email per scegliere la password e installa l'app sul telefono.</p></li>
+      <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#play"/></svg></span><h3>Avvio</h3><p>Si eliminano i dati di prova, si inseriscono i saldi di partenza e si comincia.</p></li>
     </ol>
     <div class="chiaro">
       <p><b>Da sapere prima.</b></p>

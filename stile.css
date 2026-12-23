@@ -81,3 +81,20 @@ table{border-collapse:collapse;width:100%;margin:1em 0}td,th{text-align:left;pad
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}details p{margin:.7em 0 0}
 @media(max-width:900px){.guida{grid-template-columns:1fr}.indice{position:static;max-height:none;border-bottom:1px solid var(--line)}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.g2{grid-template-columns:1fr}.g4{gap:24px 14px}.nav b{width:100%}}
+/* Icone: un colore per area (presenze, ferie, turni, paghe, documenti) */
+.ic{--c:light-dark(#0b7a75,#5fd0c8);flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:13px;color:var(--c);background:color-mix(in srgb,var(--c) 15%,var(--card))}
+.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pre{--c:light-dark(#137a4b,#5fd39a)}.fer{--c:light-dark(#a85a00,#ffb95e)}.tur{--c:light-dark(#1f5f9b,#7db8f0)}.pag{--c:light-dark(#b80f6b,#ff7cc0)}.doc{--c:light-dark(#0b7a75,#5fd0c8)}
+.nav b{display:flex;align-items:center;gap:10px;font-size:19px}.marchio{width:15px;height:25px}
+.chips li{display:flex;align-items:center;gap:7px;padding:5px 14px 5px 6px}.chips .ic{width:28px;height:28px;border-radius:50%}.chips .ic svg{width:16px;height:16px}
+.lista li{display:flex;gap:14px;align-items:flex-start}
+.riga .d{display:flex;gap:12px;align-items:center}.riga .ic{width:36px;height:36px;border-radius:11px}.riga .ic svg{width:20px;height:20px}
+.v .ic,.m .ic{width:52px;height:52px;border-radius:15px;margin-bottom:14px}.v .ic svg,.m .ic svg{width:28px;height:28px}
+.m{border-top:4px solid var(--c)}
+.passo{border-top-color:var(--c)}.testa{display:flex;align-items:center;gap:12px;margin-bottom:12px}.passo .ora{color:var(--c)}
+.passo img.largo{max-width:none;border-width:3px;border-radius:12px;aspect-ratio:4/3;object-fit:cover;object-position:left top}
+.partenza li{padding-top:0}.partenza li .ic{display:grid;width:52px;height:52px;margin-bottom:14px}.partenza li .ic svg{width:28px;height:28px}
+.partenza li::before{left:40px;top:-8px;width:26px;height:26px;font-size:14px}
+h2.con{display:flex;align-items:center;gap:14px}
+.indice a{display:flex;align-items:center;gap:10px}.indice .ic{width:28px;height:28px;border-radius:8px}.indice .ic svg{width:16px;height:16px}
+@media(max-width:560px){.passo img.largo{max-width:320px}.riga .f{display:none}.riga{gap:10px}}

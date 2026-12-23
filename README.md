@@ -9,3 +9,5 @@ https://michelecatalano.github.io/gestore-dipendenti-presentazione/
 - `stile.css`, `img/`: aspetto e immagini.
 
 Azienda, persone e dati nelle schermate sono inventati. Il codice del gestionale è in un repository separato e privato.
+
+Icone: [Lucide](https://lucide.dev), licenza ISC.
