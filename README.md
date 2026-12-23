@@ -1,8 +1,11 @@
 # Gestore dipendenti – presentazione
 
-Pagina di presentazione del gestionale del personale per le aziende interessate.
+Sito di presentazione del gestionale del personale, pubblicato con GitHub Pages dal ramo `main`:
+https://michelecatalano.github.io/gestore-dipendenti-presentazione/
 
-- `index.html`: la pagina, in un unico file (schermate incluse, con soli dati di prova).
-- Pubblicata con GitHub Pages dal ramo `main`, cartella principale.
+- `index.html`: presentazione per le aziende interessate.
+- `schermate.html`: galleria delle schermate, con l'aspetto standard.
+- `guida.html`: guida per ufficio, dipendenti e chi installa.
+- `stile.css`, `img/`: aspetto e immagini.
 
-Il codice del gestionale è in un repository separato e privato.
+Azienda, persone e dati nelle schermate sono inventati. Il codice del gestionale è in un repository separato e privato.
