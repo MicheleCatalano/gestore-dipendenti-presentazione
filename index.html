@@ -13,13 +13,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="stile.css">
 </head><body>
-<nav class="nav" aria-label="Pagine"><div class="in"><b><svg class="marchio" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#17885a"/><circle cx="212" cy="150" r="58" fill="#bff0d6"/><path d="M116 290l100 100 184-204" fill="none" stroke="#fff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/></svg>Gestore dipendenti</b><a href="index.html" aria-current=page>Presentazione</a><a href="schermate.html">Schermate</a><a href="guida.html">Guida</a></div></nav>
+<nav class="nav" aria-label="Pagine"><div class="in"><b><svg class="marchio" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#17885a"/><circle cx="212" cy="150" r="58" fill="#bff0d6"/><path d="M116 290l100 100 184-204" fill="none" stroke="#fff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/></svg>Gestore dipendenti</b><a href="index.html" aria-current=page>Presentazione</a><a href="giro.html">Giro guidato</a><a href="schermate.html">Schermate</a><a href="guida.html">Guida</a></div></nav>
 <header class="band hero">
   <div class="in">
     <div>
       <h1>Il personale in ordine, dal telefono dei dipendenti</h1>
       <p class="lead">Presenze, ferie, turni e buste paga in un'unica app con il nome e i colori della vostra azienda. I dipendenti la usano dal telefono, l'ufficio dal computer o dal telefono, il consulente riceve il mese già pronto.</p>
-      <a class="cta" href="guida.html">Leggi la guida</a>
+      <a class="cta" href="giro.html">Provatelo con un clic</a> <a class="cta chiara" href="guida.html">Leggi la guida</a>
       <ul class="chips"><li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#qr-code"/></svg></span>Timbratura con QR</li><li><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#sun"/></svg></span>Ferie e permessi</li><li><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#arrow-left-right"/></svg></span>Cambi turno</li><li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#receipt-text"/></svg></span>Buste paga</li><li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#calculator"/></svg></span>Rendiconto per il consulente</li></ul>
     </div>
     <div>
@@ -58,6 +58,7 @@
       <div class="passo pag"><div class="testa"><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#calculator"/></svg></span><div class="ora">fine mese</div></div><h3>Il consulente riceve il mese</h3><p>Il cartellino è già calcolato: ritardi, flessibilità, ore extra, ferie e permessi. Si chiude il mese e si invia il rendiconto.</p><a class="apri" href="img/pc-cartellino.webp"><img class="largo" src="img/pc-cartellino.webp" width="1600" height="1075" loading="lazy" alt="Cartellino del mese già calcolato"></a></div>
     </div>
     <p class="nota">Nomi e orari d'esempio.</p>
+    <p><a class="cta" href="giro.html">Fate il giro guidato</a></p>
   </div>
 </section>
 
@@ -155,15 +156,27 @@
       <li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#mail"/></svg></span><h3>Invito ai dipendenti</h3><p>Ognuno riceve un'email per scegliere la password e installa l'app sul telefono.</p></li>
       <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#play"/></svg></span><h3>Avvio</h3><p>Si eliminano i dati di prova, si inseriscono i saldi di partenza e si comincia.</p></li>
     </ol>
-    <div class="chiaro">
-      <p><b>Da sapere prima.</b></p>
-      <p>I parametri del contratto collettivo (ferie, permessi, maturazioni) e i testi privacy vanno confermati con il vostro consulente del lavoro: il gestionale li applica, non li sostituisce.</p>
-      <p>I valori ufficiali restano quelli del cedolino: il gestionale serve a gestire presenze e richieste, non a elaborare le paghe.</p>
-    </div>
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="limiti">
+  <div class="in due">
+    <div>
+      <h2>Cosa sapere prima</h2>
+      <p class="lead">I limiti si dicono all'inizio, non dopo l'installazione. Se uno di questi punti è decisivo per voi, è meglio saperlo ora.</p>
+    </div>
+    <ul class="lista">
+      <li><span class="ic fer"><svg aria-hidden="true"><use href="icone.svg#clock"/></svg></span><div><b>I turni a cavallo di mezzanotte non sono gestiti</b>Un turno deve iniziare e finire nello stesso giorno. Per chi lavora di notte, oggi il gestionale non è adatto.</div></li>
+      <li><span class="ic pre"><svg aria-hidden="true"><use href="icone.svg#smartphone"/></svg></span><div><b>Per timbrare serve la rete</b>Senza connessione l'app avvisa che la timbratura non è stata registrata e non la conserva per dopo. Se manca solo al telefono, si può usare il PIN sulla postazione; altrimenti si chiede la correzione.</div></li>
+      <li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#calculator"/></svg></span><div><b>Il tracciato paghe va provato con il consulente</b>C'è un CSV generico, un riepilogo mensile e modelli di partenza per Zucchetti, TeamSystem, Inaz e Wolters Kluwer. Non sono tracciati ufficiali: ogni studio configura il proprio.</div></li>
+      <li><span class="ic tur"><svg aria-hidden="true"><use href="icone.svg#server"/></svg></span><div><b>Più sedi, un solo calendario di festività</b>I dipendenti si assegnano alla loro sede, ma santo patrono e festività aziendali valgono per tutta l'azienda.</div></li>
+      <li><span class="ic pag"><svg aria-hidden="true"><use href="icone.svg#receipt-text"/></svg></span><div><b>Non elabora le paghe</b>Gestisce presenze e richieste: i valori ufficiali restano quelli del cedolino.</div></li>
+      <li><span class="ic doc"><svg aria-hidden="true"><use href="icone.svg#file-check"/></svg></span><div><b>Contratto e privacy vanno confermati</b>I parametri del CCNL e i testi privacy vanno verificati con il vostro consulente: il gestionale li applica, non li sostituisce.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band mare">
   <div class="in">
     <h2>Guardatelo da vicino</h2>
     <p class="lead">Quattro pagine che l'ufficio usa più spesso. Toccate un'immagine per ingrandirla.</p>

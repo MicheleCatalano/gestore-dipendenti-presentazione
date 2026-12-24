@@ -4,6 +4,7 @@ Sito di presentazione del gestionale del personale, pubblicato con GitHub Pages 
 https://michelecatalano.github.io/gestore-dipendenti-presentazione/
 
 - `index.html`: presentazione per le aziende interessate.
+- `giro.html`, `giro.js`: giro guidato sulle schermate, un clic alla volta.
 - `schermate.html`: galleria delle schermate, con l'aspetto standard.
 - `guida.html`: guida per ufficio, dipendenti e chi installa.
 - `stile.css`, `img/`: aspetto e immagini.
